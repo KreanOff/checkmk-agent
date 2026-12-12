@@ -1,1 +1,0 @@
-# checkmk-agent
